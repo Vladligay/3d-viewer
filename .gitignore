@@ -1,0 +1,6 @@
+.cache/
+.config/
+.ssh/
+.gitconfig
+tunnel.log
+start.sh
