@@ -24,8 +24,10 @@
         import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
         import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
-        const tg = window.Telegram.WebApp;
-        tg.expand();
+        // Безопасная проверка для Telegram
+        if (window.Telegram && window.Telegram.WebApp) {
+            window.Telegram.WebApp.expand();
+        }
 
         const scene = new THREE.Scene();
         scene.background = new THREE.Color(0xeeeeee);
